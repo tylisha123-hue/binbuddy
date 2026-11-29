@@ -1,0 +1,351 @@
+{
+  "@@locale": "en",
+  "appTitle": "BinBuddy",
+  "welcomeMessage": "Welcome! Let's sort waste the right way.",
+  "systemCheckTitle": "System check",
+  "backendLabel": "Server",
+  "databaseLabel": "Database",
+  "versionLabel": "Version",
+  "apiAddressLabel": "Server address",
+  "statusConnected": "Connected",
+  "statusUnavailable": "Not available",
+  "statusChecking": "Checking…",
+  "retry": "Try again",
+  "languageLabel": "Language",
+  "connectionHelp": "Could not reach the server. Check that Docker is running, then run this on your computer: adb reverse tcp:8000 tcp:8000",
+  "splashTagline": "Your friend for clean, sorted waste",
+  "chooseLanguageTitle": "Choose your language",
+  "chooseLanguageSubtitle": "You can change this later in Settings.",
+  "continueButton": "Continue",
+  "onboardingScanTitle": "Scan your waste",
+  "onboardingScanBody": "Take a photo and BinBuddy tells you what it is and where it goes.",
+  "onboardingAskTitle": "Ask or talk",
+  "onboardingAskBody": "Type or speak your question about waste and recycling.",
+  "onboardingLearnTitle": "Learn and recycle",
+  "onboardingLearnBody": "Short lessons and quizzes, plus a fair-value calculator for waste collectors.",
+  "skipButton": "Skip",
+  "nextButton": "Next",
+  "getStartedButton": "Get started",
+  "onboardingPageLabel": "Page {current} of {total}",
+  "@onboardingPageLabel": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "navHome": "Home",
+  "navLearn": "Learn",
+  "navSettings": "Settings",
+  "homeGreeting": "Hello! What would you like to do?",
+  "featureAskTitle": "Ask BinBuddy",
+  "featureAskSubtitle": "Chat about waste and recycling",
+  "featureScanTitle": "Scan Waste",
+  "featureScanSubtitle": "Take a photo to find out where it goes",
+  "featureTalkTitle": "Talk to BinBuddy",
+  "featureTalkSubtitle": "Ask with your voice",
+  "featureCollectorTitle": "Collector Support",
+  "featureCollectorSubtitle": "Estimate the value of collected material",
+  "featureLearnTitle": "Learn & Recycle",
+  "featureLearnSubtitle": "Lessons and quizzes",
+  "streamsTitle": "Separate waste into 4 types",
+  "streamWet": "Wet",
+  "streamWetExamples": "Food, peels, tea leaves",
+  "streamDry": "Dry",
+  "streamDryExamples": "Paper, plastic, metal, glass",
+  "streamSanitary": "Sanitary",
+  "streamSanitaryExamples": "Diapers, sanitary pads",
+  "streamSpecialCare": "Special care",
+  "streamSpecialCareExamples": "Batteries, medicines, e-waste",
+  "comingSoonTitle": "Coming soon",
+  "comingSoonBody": "This feature is being built and will be added in phase {phase}.",
+  "@comingSoonBody": {
+    "placeholders": {
+      "phase": {
+        "type": "int"
+      }
+    }
+  },
+  "backToHome": "Back to home",
+  "settingsTitle": "Settings",
+  "textSizeLabel": "Text size",
+  "textSizePreview": "This is how text will look.",
+  "textSizeSmaller": "Smaller text",
+  "textSizeLarger": "Larger text",
+  "showIntroAgain": "Show introduction again",
+  "systemCheckLink": "System check (for developers)",
+  "chatInputHint": "Type your question…",
+  "chatSend": "Send",
+  "chatEmptyTitle": "Ask me about waste, recycling or composting",
+  "chatGuestNote": "Chats are not saved while you are not logged in.",
+  "chatSuggestion1": "Where should I throw old batteries?",
+  "chatSuggestion2": "Can chips packets be recycled?",
+  "chatSuggestion3": "How do I compost at home?",
+  "chatTyping": "BinBuddy is typing…",
+  "chatSampleModeBanner": "Sample mode: answers come from the knowledge base, not from real AI.",
+  "chatDisclaimer": "BinBuddy can make mistakes. Local rules may differ — check with your municipal body.",
+  "chatClear": "Clear chat",
+  "chatErrorNetwork": "Could not reach the server. Check your connection.",
+  "chatErrorAi": "The AI service is busy or not set up. Please try again later.",
+  "chatErrorRateLimit": "Too many questions in a short time. Please wait a minute.",
+  "chatErrorUnknown": "Something went wrong. Please try again.",
+  "sourceGeneral": "General guidance",
+  "sourceLocal": "Local rule: {city}",
+  "@sourceLocal": {
+    "placeholders": {
+      "city": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceTapToSpeak": "Tap the microphone and ask your question",
+  "voiceListening": "Listening…",
+  "voiceThinking": "Thinking…",
+  "voiceSpeaking": "Speaking…",
+  "voiceMicStart": "Start speaking",
+  "voiceMicStop": "Stop listening",
+  "voiceStopSpeaking": "Stop",
+  "voiceReplay": "Replay answer",
+  "voiceTypeInstead": "Type instead",
+  "voiceErrorPermission": "Microphone permission is needed. Please allow it in your phone settings.",
+  "voiceErrorNotAvailable": "Speech recognition is not available on this device. You can type instead.",
+  "voiceErrorLanguage": "Voice input for this language is not installed on this device. Try English, or type instead.",
+  "voiceErrorNoSpeech": "I didn't hear anything. Tap the microphone and try again.",
+  "voiceTtsUnavailable": "This device cannot read answers aloud in this language. Please read the answer on screen.",
+  "readAloud": "Read aloud",
+  "speechSpeedLabel": "Speaking speed",
+  "speechSlow": "Slow",
+  "speechNormal": "Normal",
+  "speechFast": "Fast",
+  "authLoginTitle": "Log in",
+  "authRegisterTitle": "Create account",
+  "authWhy": "Logging in is optional. It saves your chats and scans, and lets you earn points for lessons.",
+  "authEmail": "Email",
+  "authEmailInvalid": "Enter a valid email address",
+  "authPassword": "Password",
+  "authPasswordRequired": "Enter your password",
+  "authPasswordRule": "At least 8 characters, with a letter and a number",
+  "authName": "Your name",
+  "authNameRequired": "Enter your name",
+  "authIsCollector": "I collect recyclable materials",
+  "authLoginButton": "Log in",
+  "authRegisterButton": "Create account",
+  "authNoAccount": "No account yet? Create one",
+  "authHaveAccount": "Already have an account? Log in",
+  "authErrorWrong": "Incorrect email or password.",
+  "authErrorEmailTaken": "An account with this email already exists.",
+  "authErrorInvalid": "Please check the details you entered.",
+  "authLogout": "Log out",
+  "authDeleteAccount": "Delete my account",
+  "authDeleteConfirm": "This permanently deletes your account, chats, scans and points. This cannot be undone.",
+  "cancel": "Cancel",
+  "profileGuestTitle": "You are using BinBuddy as a guest",
+  "profileCollectorBadge": "Collector",
+  "profilePoints": "{points} points",
+  "@profilePoints": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "profilePointsNote": "Points are rewards for learning. They are not money.",
+  "historyTitle": "Conversation history",
+  "historyEmpty": "No saved conversations yet.",
+  "historyDelete": "Delete conversation",
+  "scanIntro": "Take a photo of one waste item, or choose one from your gallery.",
+  "scanTips": "Tips: one item at a time, good light, fill the photo with the item.",
+  "scanTakePhoto": "Take a photo",
+  "scanFromGallery": "Choose from gallery",
+  "scanPhotoLabel": "Photo of the waste item",
+  "scanHintLabel": "What is it? (optional)",
+  "scanHintExample": "For example: chips packet",
+  "scanAnalyze": "Find out where it goes",
+  "scanAnalyzing": "Analysing…",
+  "scanPrivacy": "Your photo is only used for this check and is not stored.",
+  "scanErrorImage": "This file could not be used. Please choose a JPEG or PNG photo under 5 MB.",
+  "scanResultTitle": "Result",
+  "scanSampleBanner": "Sample mode: the photo was not analysed by AI. The result is based on your answer.",
+  "scanUnknown": "Unknown",
+  "scanGoesTo": "Goes in: {stream}",
+  "@scanGoesTo": {
+    "placeholders": {
+      "stream": {
+        "type": "String"
+      }
+    }
+  },
+  "scanConfidence": "Confidence",
+  "scanConfidenceHigh": "High",
+  "scanConfidenceMedium": "Medium",
+  "scanConfidenceLow": "Low",
+  "scanNeedsSeparation": "Mixed item: separate the parts before throwing it away.",
+  "scanWhy": "Why",
+  "scanHowToDispose": "How to dispose of it",
+  "scanRecycling": "Recycling",
+  "scanHowToSeparate": "How to separate it",
+  "scanRecyclableYes": "Usually recyclable.",
+  "scanRecyclableMaybe": "Recyclable only in some cases.",
+  "scanRecyclableNo": "Not recyclable.",
+  "scanLocalRules": "General guidance. Your city's collection rules may differ.",
+  "scanAnother": "Scan another item",
+  "scanReport": "Report a wrong result",
+  "scanReportQuestion": "Where should it go?",
+  "scanReportComment": "What was wrong? (optional)",
+  "scanReportSend": "Send report",
+  "scanReportThanks": "Thank you! Your report helps improve BinBuddy.",
+  "collectorIntro": "Estimate how much your collected materials may be worth. Prices change, so these are estimates, not offers.",
+  "collectorCity": "City for prices",
+  "collectorAllIndia": "All India (default)",
+  "collectorSampleBanner": "Sample prices: these are example values, not real market rates.",
+  "collectorPerKg": "{min} – {max} per kg",
+  "@collectorPerKg": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "collectorNoPrice": "No price available yet",
+  "materialPetBottle": "Plastic bottles (PET)",
+  "materialRigidPlastic": "Other hard plastic",
+  "materialCardboard": "Cardboard",
+  "materialNewspaper": "Newspaper",
+  "materialMixedPaper": "Paper",
+  "materialAluminiumCan": "Aluminium cans",
+  "materialIronSteel": "Iron and steel",
+  "materialGlassBottle": "Glass bottles",
+  "collectorCalcIntro": "Enter the weight and condition of the material.",
+  "collectorQuantity": "Quantity",
+  "collectorQtyInvalid": "Enter a weight between 0.01 and 10000 kg.",
+  "collectorQuality": "Condition",
+  "collectorClean": "Clean",
+  "collectorAverage": "Average",
+  "collectorPoor": "Dirty",
+  "collectorCalculate": "Calculate",
+  "collectorBreakdown": "How it is calculated",
+  "collectorVerified": "Verified price",
+  "collectorSample": "Sample price",
+  "collectorRate": "Price per kg",
+  "collectorPayment": "Estimated payment",
+  "collectorFormula": "= {qty} kg × price per kg",
+  "@collectorFormula": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "collectorReward": "Reward points",
+  "collectorPointsValue": "+{points} points ({perKg} per kg)",
+  "@collectorPointsValue": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      },
+      "perKg": {
+        "type": "String"
+      }
+    }
+  },
+  "collectorTotal": "Total estimate",
+  "collectorTotalValue": "{min} – {max} + {points} points",
+  "@collectorTotalValue": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      },
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "collectorPriceArea": "Price area: {area}",
+  "@collectorPriceArea": {
+    "placeholders": {
+      "area": {
+        "type": "String"
+      }
+    }
+  },
+  "collectorSource": "Source: {source}",
+  "@collectorSource": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "collectorNoteSample": "Sample price: not a real market rate.",
+  "collectorNoteNoCity": "No price for your city yet, so the all-India price was used.",
+  "collectorNoteGrade": "No price for this condition, so the average price × {multiplier} was used.",
+  "@collectorNoteGrade": {
+    "placeholders": {
+      "multiplier": {
+        "type": "String"
+      }
+    }
+  },
+  "collectorNotePoints": "Points are only an estimate. They are added when a partner buyer confirms a sale (not available yet). No payment is promised.",
+  "collectorNoteVary": "Buyers may pay more or less depending on the day and the material.",
+  "learnProgress": "{done} of {total} lessons completed",
+  "@learnProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "learnCompleted": "Completed",
+  "learnStartQuiz": "Take the quiz",
+  "learnQuizTitle": "Quiz",
+  "learnQuestionOf": "Question {current} of {total}",
+  "@learnQuestionOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "learnCorrect": "Correct!",
+  "learnWrong": "Not quite.",
+  "learnFinish": "See my score",
+  "learnScore": "{score} / {total}",
+  "@learnScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "learnPassed": "Well done! You completed this lesson.",
+  "learnNotPassed": "Almost! Try again to complete the lesson.",
+  "learnPointsEarned": "+{points} points earned",
+  "@learnPointsEarned": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "learnLoginForPoints": "Log in to save your progress and earn points.",
+  "learnBackToLesson": "Back"
+}
