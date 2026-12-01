@@ -1,5 +1,7 @@
 # BinBuddy – AI Waste Management Assistant
 
+**Presentation link:** https://drive.google.com/file/d/1MaR8SjBk791MdYt3K1fyq1vToBRFljmR/view?usp=sharing
+
 Flutter (Android) + FastAPI + PostgreSQL/pgvector + Docker.
 Waste is classified into India's four source-segregation streams under the
 Solid Waste Management Rules, 2026: **wet, dry, sanitary, special care**
